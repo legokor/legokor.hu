@@ -10,6 +10,7 @@ members:
     - dorogi-dome
     - czegledi-krisztian
     - harsanyi-levente
+    - burulitisz-nikosz-david
 ---
 
 A projekt elsősorban a névadó eszköz (Leap Motion Controller) megismerését, és határainak feltérképezését tűzte ki célul. Azonban a projekt fejlődésével, már nem csak ezzel az egy eszközzel foglalkozik, hanem a tagok - és persze az újoncok is - már az AR/VR birodalmába is betekintést nyerhetnek.

@@ -5,12 +5,14 @@ logo: indact.svg
 preview: indactlogo.jpg
 status: active
 introduction: A LEGO kör ipari irányítástechnikával foglalkozó projektje.
-leader: kabacs-mate
+leader: kiss-anna-erika
 members:
-    - erdei-sandor
-    - varga-peter
-    - kiss-anna-erika
     - lorincz-zsofia
+    - kovacshazy-dora
+    - koszo-gerda
+    - karnitscher-vilmos-sandor
+    - jonas-karoly-gabor
+    - bodi-tamas
 ---
 
 Az INDACT (INDustrial Automation and Conrol Technology) a LEGO kör ipari irányítástechnikával és automatizálással foglalkozó projektje. A projekt egy hengerkoordináta-rendszerben mozgó robotkar építésével és fejlesztésével foglalkozik, melyen emberi kézre hasonlító megfogó szerkezet található.

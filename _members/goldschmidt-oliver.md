@@ -4,6 +4,6 @@ title: Goldschmidt Olivér
 name: Goldschmidt Olivér
 username: goldschmidt-oliver
 roles:
-    - Újonc
+    - Tag
 image: /images/members/GoldschmidtOliver.jpg
 ---

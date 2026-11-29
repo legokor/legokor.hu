@@ -5,9 +5,9 @@ layout: default
 
 # Tanfolyamaink
 
-<!-- > Jelenleg nincs aktív tanfolyamunk. -->
+> Jelenleg nincs aktív tanfolyamunk.
 
-Érdekel a robotika? Szeretnél megismerkedni a Mesterséges Intelligencia nyújtotta lehetőségekkel? Esetleg megismerkednél a Unity-s játék készítés alapjaival?
+<!-- Érdekel a robotika? Szeretnél megismerkedni a Mesterséges Intelligencia nyújtotta lehetőségekkel? Esetleg megismerkednél a Unity-s játék készítés alapjaival?
 
 Idén tavasszal három tanfolyamot indítunk. A hagyományos robotika tanfolyamunk mellett, egy MI témájú és egy Unity alapozó tanfolyammal is készültünk nektek!
 
@@ -68,4 +68,4 @@ Fontos megjegyezni, hogy ez egy _hobbi_, ami azért csinál mindenki mert szeret
 > | 2026. 03. 10 | 18:00       | TBA          | Elmélyedés a Unity világában               |
 > | 2026. 03. 17 | 18:00       | TBA          | Elmélyedés a Unity világában               |
 > | 2026. 03. 31 | 18:00       | TBA          | 3D Flappy Bird Workshop                    |
-> | 2026. 04. 01 | 18:00       | TBA          | Vizsga                                     |
+> | 2026. 04. 01 | 18:00       | TBA          | Vizsga                                     | -->

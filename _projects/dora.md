@@ -7,12 +7,10 @@ preview: dora.jpg
 introduction: A LEGO Kör robotautó fejlesztésével foglalkozó projektje.
 leader: bacskai-kristof
 members:
-    - kiovics-daniel
     - mandzsu-bendeguz
     - bacskai-kristof
     - szuromi-mihaly
     - falucskai-andras
-    - op-den-kelder-abel
     - umann-david
 ---
 

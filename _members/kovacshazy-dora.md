@@ -4,5 +4,6 @@ title: Kovácsházy Dóra
 name: Kovácsházy Dóra
 username: kovacshazy-dora
 roles:
-    - Újonc
+    - Tag
+    - PR menedzser
 ---

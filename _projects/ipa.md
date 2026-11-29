@@ -11,6 +11,7 @@ members:
     - toth-gabor
     - horvath-mate
     - fejes-aliz
+    - totpal-balint-benedek
 ---
 
 Az IPA (Ion Propulsion Applications) jelenleg a kör legfiatalabb projektje. Célja a különböző alternatív elektromos meghajtások vizsgálata, működésük és alkalmazhatóságuk megértése. A folyamat végére egy légkörben működő ionhajtóművet tervezünk készíteni, amit egy vízben működő egység építése is követhet a későbbiekben.

@@ -19,6 +19,8 @@ members:
     - zalan-petra
     - varga-laboczki-vazul
     - szabo-tamas-janos
+    - szuromi-mihaly
+    - tresz-adrian
 ---
 
 Körünk MI projektjének fő célja egy csapatba gyűjteni a mesterséges intelligencia iránt érdeklődő szakkollégistákat. Itt a közös munka során egymást váltják a korábbi tapasztalattal rendelkező, és a lelkes, újonnan érkező tagok. Az összetett témához szükséges folyamatos tudáscserét a félév során workshopok tartásával igyekszünk folyamatosan fenntartani.

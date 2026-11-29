@@ -2,11 +2,11 @@
 # Working with the site
 ## Installation
 1. Requirement: [Ruby](http://rubyinstaller.org/)
-2. `gem install jekyll`
+2. Install the project dependencies with `bundle install`.
 
 ## Hosting the site on local machine:
 
-1. `jekyll serve` in the root directory of this repository
+1. Run `bundle exec jekyll serve` in the root directory of this repository
 2. You can view your site at `localhost:4000`
 
 # Know-How:
